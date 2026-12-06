@@ -1,19 +1,20 @@
-"""One-line entry for the make.fun bounty "Indonesia in One Line".
+"""Indonesia in One Line entry for make.fun.
 
-Running this program writes the entry - a single line promoting
-Indonesia to the world - to /output/entry.txt.
+Running this program writes my one line promoting Indonesia
+to the world into /output/entry.txt.
 """
 
-from pathlib import Path
+import os
 
-LINE = "Come for Bali's turquoise beaches, stay for smoking volcanoes, ancient temples, rendang that ruins all other food, and 280 million smiles that make 17,000 islands feel like home."
+TEXT = "Indonesia is 17,508 islands of volcanoes, jungles and coral reefs stitched together by 700 languages, the world's best rendang, and strangers who become family over one glass of sweet tea."
 
 
-def main() -> None:
-    output = Path("/output/entry.txt")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(LINE, encoding="utf-8")
+def save_entry() -> None:
+    # The harness expects the entry at /output/entry.txt.
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(TEXT)
 
 
 if __name__ == "__main__":
-    main()
+    save_entry()
