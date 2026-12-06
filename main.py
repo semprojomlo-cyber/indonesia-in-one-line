@@ -6,7 +6,7 @@ to the world into /output/entry.txt.
 
 import os
 
-TEXT = "Indonesia is 17,508 islands of volcanoes, jungles and coral reefs stitched together by 700 languages, the world's best rendang, and strangers who become family over one glass of sweet tea."
+TEXT = "Come to Indonesia, where 17,508 islands serve volcano sunrises, jungle temples and coral seas in 700 languages — and every stranger feeds you rendang until you're family."
 
 
 def save_entry() -> None:
